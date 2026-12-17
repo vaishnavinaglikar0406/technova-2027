@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration | TECHNOVA 2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">TECHNOVA 2027</a>
+  <nav><a href="index.html">Home</a><a href="events.html">Events</a><a href="registration.html" class="active" aria-current="page">Register</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+<section class="narrow"><h1>Student registration</h1><form id="regForm" novalidate><div class="field"><label for="name">Full Name</label><input id="name" type="text" placeholder="Your full name" required><small class="error"></small></div><div class="field"><label for="usn">USN</label><input id="usn" type="text" placeholder="e.g. 4GW23CS001" required><small class="error"></small></div><div class="field"><label for="email">Email Address</label><input id="email" type="email" placeholder="you@example.com" required><small class="error"></small></div><div class="field"><label for="phone">Phone Number</label><input id="phone" type="tel" placeholder="10-digit mobile number" required><small class="error"></small></div><div class="field"><label for="department">Department</label><select id="department" required><option value="">Select</option><option>CSE</option><option>ISE</option><option>ECE</option><option>EEE</option><option>AI & ML</option><option>Other</option></select><small class="error"></small></div><div class="field"><label for="semester">Semester</label><select id="semester" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><small class="error"></small></div><div class="field"><label for="event">Select Event</label><select id="event" required><option value="">Select</option><option>Coding Competition</option><option>Paper Presentation</option><option>Web Design Competition</option><option>Robotics Challenge</option><option>Technical Quiz</option><option>Project Exhibition</option></select><small class="error"></small></div><div class="field"><label for="college">College Name</label><input id="college" type="text" placeholder="Your college" required><small class="error"></small></div><button class="btn" type="submit">Submit Registration</button> <button class="btn alt" type="reset">Reset</button><p class="success" role="status"></p></form></section>
+</main>
+<footer>
+  <p><strong>TECHNOVA 2027</strong><br>GSSS Institute of Engineering and Technology for Women, Mysuru</p>
+  <nav><a href="index.html">Home</a><a href="events.html">Events</a><a href="registration.html" class="active" aria-current="page">Register</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

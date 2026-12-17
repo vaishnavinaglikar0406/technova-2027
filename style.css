@@ -1,0 +1,76 @@
+/* Theme colours: change them here */
+:root { --navy:#0a0e2d; --panel:#151a45; --purple:#7c3aed; --cyan:#22d3ee; --text:#eef0ff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--navy); color:var(--text); font-family:"Trebuchet MS",Segoe UI,sans-serif; line-height:1.6; }
+a { color:var(--cyan); }
+
+/* Navigation and footer (Flexbox) */
+header, footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding:16px 6%; background:var(--panel); }
+header { position:sticky; top:0; z-index:5; border-bottom:3px solid var(--purple); }
+nav { display:flex; flex-wrap:wrap; gap:18px; }
+nav a, .logo { text-decoration:none; color:var(--text); }
+.logo { font-size:1.3rem; font-weight:bold; letter-spacing:2px; }
+nav a:hover, nav a.active { color:var(--cyan); }
+
+section { max-width:1100px; margin:0 auto; padding:40px 20px; }
+.narrow { max-width:640px; }
+h1, h2 { margin-bottom:16px; line-height:1.2; }
+ul { padding-left:22px; }
+address { font-style:normal; margin-bottom:12px; }
+
+/* Hero with background image */
+.hero { max-width:none; text-align:center; padding:70px 20px;
+  background:linear-gradient(rgba(10,14,45,.7),rgba(60,20,120,.7)), url("images/fest-banner.jpg") center/cover; }
+.hero h1 { font-size:clamp(2.3rem,8vw,5rem); animation:rise 1s ease; }
+.tag { font-size:1.4rem; color:var(--cyan); }
+@keyframes rise { from { opacity:0; transform:translateY(20px); } }
+.countdown { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin:28px 0; }
+.countdown div { min-width:85px; padding:12px; background:var(--panel); border:1px solid var(--cyan); border-radius:10px; }
+.countdown b { display:block; font-size:2rem; }
+
+/* Buttons */
+.btn, .toggle { display:inline-block; border:0; border-radius:30px; padding:11px 26px; cursor:pointer; color:#fff; font:inherit; font-weight:bold; text-decoration:none;
+  background:linear-gradient(90deg,var(--purple),#0e7490); transition:transform .2s, box-shadow .2s; }
+.btn:hover, .toggle:hover { transform:translateY(-2px); box-shadow:0 6px 18px rgba(34,211,238,.35); }
+.btn.alt { background:#475569; }
+.toggle { padding:4px 14px; margin-top:6px; font-size:.85rem; }
+
+/* Cards and gallery (CSS Grid) */
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+.card { padding:20px; background:var(--panel); border-radius:12px; border-top:4px solid var(--purple); transition:transform .3s; }
+.card:hover { transform:translateY(-6px); border-color:var(--cyan); }
+
+/* Table */
+.scroll { overflow-x:auto; margin-bottom:20px; }
+table { width:100%; min-width:700px; border-collapse:collapse; }
+th, td { padding:12px; text-align:left; vertical-align:top; }
+th { background:var(--purple); }
+tbody tr:nth-child(odd) { background:var(--panel); }
+tbody tr:nth-child(even) { background:#1e245c; }
+tbody tr:hover { background:#2c2f75; }
+.details { display:none; color:var(--cyan); margin-top:8px; }
+
+/* Forms */
+.field { margin-bottom:14px; }
+label { display:block; font-weight:bold; }
+input, select, textarea { width:100%; padding:10px; font:inherit; border:2px solid #3b4280; border-radius:8px; background:#fff; color:#111; }
+input:focus, select:focus, textarea:focus { border-color:var(--cyan); outline:none; }
+.invalid { border-color:#f87171; }
+.error { color:#fca5a5; }
+.success { color:#4ade80; font-weight:bold; margin-top:14px; }
+
+/* Gallery and lightbox */
+figure { text-align:center; overflow:hidden; border-radius:14px; background:var(--panel); }
+figure img { display:block; width:100%; aspect-ratio:3/2; object-fit:cover; cursor:pointer; transition:transform .4s; }
+figure img:hover, figure img:focus { transform:scale(1.08); }
+figcaption { position:relative; padding:8px; background:var(--panel); }
+#lightbox { display:none; position:fixed; inset:0; z-index:10; background:rgba(0,0,0,.92); padding:20px; text-align:center; }
+#lightbox img { display:block; margin:16px auto; max-width:100%; max-height:80vh; }
+
+/* Tablet and mobile */
+@media (max-width:900px) { section { padding:32px 18px; } }
+@media (max-width:600px) {
+  header, footer { flex-direction:column; text-align:center; }
+  nav { justify-content:center; gap:12px; }
+  .countdown div { min-width:70px; }
+}
